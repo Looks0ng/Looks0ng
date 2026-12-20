@@ -3,7 +3,7 @@
 **Business Analyst | Software Engineering Student, Thammasat University**  
 Business Analysis · UI/UX Design · Frontend Development
 
-[**LinkedIn**](https://www.linkedin.com/in/siridech-burakorn) · [**Email**](mailto:looksong6.5@gmail.com)
+[**LinkedIn**](https://www.linkedin.com/in/siridech-burakorn) · [**Email**](mailto:siridech.burakorn.work@gmail.com)
 
 ---
 

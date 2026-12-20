@@ -50,6 +50,9 @@ A residential community platform comprising a resident mobile application, an ad
 
 ## Additional Projects
 
+**[Ginder](https://github.com/Neroadawat/Ginder)** · UI/UX Designer & Developer (Restaurant Admin) · Mobile Application course project, team of 4  
+A React Native app for finding nearby restaurants with friends by swiping in real time. Designed and built the web admin tool for restaurant curation: a draggable map pin for locations, opening-hour presets, photo cropping with private S3 uploads, and hiding restaurants from discovery without deleting history.
+
 **[A-SIDE](https://github.com/ixone0/chat_A-5)** · Frontend Developer  
 A desktop messaging application with direct and group chats, file sharing, and voice and video calls. Designed and developed the chat and calling interface across the Electron client and the Python socket server.
 
@@ -62,7 +65,7 @@ A desktop messaging application with direct and group chats, file sharing, and v
 | Business analysis | Requirements analysis, technical specifications, BPMN, Service Blueprint, system documentation |
 | UI/UX design | Figma, wireframing, prototyping |
 | Frontend & applications | React, Next.js, TypeScript, JavaScript, React Native (Expo), Electron |
-| Backend & data | Python, PostgreSQL, Supabase, REST APIs |
+| Backend & data | Python, FastAPI, PostgreSQL, Supabase, REST APIs |
 | Tools | Git, GitHub |
 
 ## Awards and Training

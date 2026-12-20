@@ -1,32 +1,71 @@
-# Hi, I'm Siridech Burakorn
+# Siridech Burakorn
 
-Software Engineering student at Thammasat University, focused on frontend development with **React, Next.js, and TypeScript**. I also have hands-on frontend and backend experience with a **React/Electron and Python** desktop application, alongside a Business Analyst internship.
+**Business Analyst | Software Engineering Student, Thammasat University**  
+Business Analysis · UI/UX Design · Frontend Development
 
-## Selected projects
+[**Email**](mailto:looksong6.5@gmail.com)
 
-| Project | What it does | My contribution |
-| --- | --- | --- |
-| [PDPA RoPA Management Platform](https://github.com/Neroadawat/ROPA-project) | Centralized management of Records of Processing Activities. First-prize-winning team project in the Netbay RoPA competition. | Frontend development with Next.js, React, TypeScript, and Tailwind CSS. |
-| [A-SIDE](https://github.com/ixone0/chat_A-5) | Desktop messaging application with direct/group chats, file sharing, and voice/video calls. | Frontend and backend development within a React/Electron and Python application. |
-| [NOTE2BRAINS](https://github.com/Looks0ng/note2brains) | AI-powered learning platform for document summaries, quizzes, and flashcards. | React frontend development and integration with backend APIs. |
-| [Liven](https://github.com/SETPOINT1/Liven) | Residential community platform with a web administration dashboard. | Web frontend development and API configuration for an existing AI chatbot service. |
+---
 
-These are team projects. The contribution column describes my role; the repositories contain the team's shared implementation.
+## Profile
+
+Software Engineering undergraduate at Thammasat University with experience in business analysis, UI/UX design and frontend development. I translate business requirements into specifications, workflows and interface designs, and work closely with engineers through implementation.
+
+Currently seeking a Business Analyst, Product or Software Developer internship commencing June 2027, in Thailand or overseas.
+
+B.Eng. in Software Engineering, Thammasat University · **Expected graduation: December 2027**
+
+## Professional Experience
+
+### Business Analyst Intern
+**Smartclick Solutions** · Bangkok, Thailand · May 2026 – July 2026
+
+- Analyzed requirements for a cybersecurity monitoring system that identifies potentially harmful user input.
+- Prepared technical specifications, workflow diagrams and system runbooks for the engineering team.
+- Clarified API requirements, data flows and edge cases with engineers prior to each sprint.
+
+## Featured Projects
+
+### PDPA RoPA Management Platform
+**UI/UX Designer & Frontend Developer** · **1st Place, NETBAY Hackathon**
+
+A platform that replaces spreadsheet-based tracking of Records of Processing Activities (RoPA) with recording and approval workflows for PDPA compliance.
+
+- Designed the user interface in Figma.
+- Developed the frontend in Next.js and TypeScript, and presented the solution to the judging panel.
+
+**Technologies:** Figma, Next.js, TypeScript, Tailwind CSS  
+[UI design (Figma)](https://www.figma.com/design/kAZI5uStT3UADRwwMJWMy4/RoPA-Platform-%E2%80%93-UI-Design?node-id=1-201) · [Source code](https://github.com/Neroadawat/ROPA-project)
+
+### Liven
+**Frontend Developer** · **AWS × Sansiri Future Builders Program**
+
+A residential community platform comprising a resident mobile application, an administrative web dashboard and an AI chatbot.
+
+- Developed the mobile application and the web dashboard for facility booking, parcels, announcements and a community feed.
+- Designed the chatbot prompt and a knowledge base of more than 70 entries, supplied with live facility data.
+
+**Technologies:** React, React Native (Expo), Supabase, Typhoon LLM  
+[Source code](https://github.com/SETPOINT1/Liven)
+
+## Additional Projects
+
+**[A-SIDE](https://github.com/ixone0/chat_A-5)** · Frontend Developer  
+A desktop messaging application with direct and group chats, file sharing, and voice and video calls. Designed and developed the chat and calling interface across the Electron client and the Python socket server.
+
+*All projects listed were developed in teams. The roles above describe my individual contribution.*
 
 ## Skills
 
-- **Frontend:** React, Next.js, TypeScript, JavaScript, CSS, Tailwind CSS, React Router, Vite
-- **Desktop and backend:** Electron, Python, socket programming, PostgreSQL
-- **Integration and tools:** REST APIs, Supabase, Git, GitHub, Figma
-- **Business analysis:** Requirements analysis, BPMN, Service Blueprint
+| Area | Skills and Tools |
+| :--- | :--- |
+| Business analysis | Requirements analysis, technical specifications, BPMN, Service Blueprint, system documentation |
+| UI/UX design | Figma, wireframing, prototyping |
+| Frontend & applications | React, Next.js, TypeScript, JavaScript, React Native (Expo), Electron |
+| Backend & data | Python, PostgreSQL, Supabase, REST APIs |
+| Tools | Git, GitHub |
 
-## Experience
+## Awards and Training
 
-**Business Analyst Intern — Smartclick Solutions**  
-May–July 2026 · Bangkok, Thailand
-
-Worked on technical specifications, workflow diagrams, API requirement clarification, and feature documentation in collaboration with engineers.
-
-## Contact
-
-[Email](mailto:looksong6.5@gmail.com) · [GitHub](https://github.com/Looks0ng)
+- **1st Place**, NETBAY Hackathon: Build a PDPA-ready RoPA System Competition · Netbay PCL and Thammasat University
+- **Future Builders Program: AI for the Future of Living** · AWS Thailand, Sansiri PCL and Thammasat School of Engineering

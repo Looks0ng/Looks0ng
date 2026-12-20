@@ -35,7 +35,7 @@ A platform that replaces spreadsheet-based tracking of Records of Processing Act
 - Developed the frontend in Next.js and TypeScript, and presented the solution to the judging panel.
 
 **Technologies:** Figma, Next.js, TypeScript, Tailwind CSS  
-[UI design (Figma)](https://www.figma.com/design/kAZI5uStT3UADRwwMJWMy4/RoPA-Platform-%E2%80%93-UI-Design?node-id=1-201) · [Source code](https://github.com/Neroadawat/ROPA-project)
+[**UX case study**](https://github.com/Looks0ng/ropa-ux-case-study) · [UI design (Figma)](https://www.figma.com/design/kAZI5uStT3UADRwwMJWMy4/RoPA-Platform-%E2%80%93-UI-Design?node-id=1-201) · [Source code](https://github.com/Neroadawat/ROPA-project)
 
 ### Liven
 **Frontend Developer** · **AWS × Sansiri Future Builders Program**

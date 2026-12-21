@@ -20,9 +20,11 @@ B.Eng. in Software Engineering, Thammasat University · **Expected graduation: D
 ### Business Analyst Intern
 **Smartclick Solutions** · Bangkok, Thailand · May 2026 – July 2026
 
-- Analyzed requirements for a cybersecurity monitoring system that identifies potentially harmful user input.
-- Prepared technical specifications, workflow diagrams and system runbooks for the engineering team.
-- Clarified API requirements, data flows and edge cases with engineers prior to each sprint.
+Worked on **SmartAudit**, a Privileged Access Management (PAM) platform for enterprise clients.
+
+- Gathered requirements in biweekly client meetings, including the client's permission hierarchy.
+- Prepared technical specifications, workflow diagrams and UI designs for the admin web and mobile applications.
+- Reviewed APIs, data flows and edge cases with engineers prior to each sprint, and wrote solution reports, feature guides and runbooks.
 
 ## Featured Projects
 
